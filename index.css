@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#app {
+  max-width: 60ch;
+  margin: 0 auto;
+  padding: 1ch;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1ch;
+  align-items: center;
+}
+table {
+    width: 100%;
+    text-align: center;
+    border: 4px inset #347474;
+}
+thead {
+    border-bottom: 2px solid #347474;
+    text-transform: uppercase;
+}
+th,
+td {
+border:2.5px solid #347474;
+padding: 2px
+}
+tbody tr:nth-child(odd) { 
+    background: #42b883; 
+}
